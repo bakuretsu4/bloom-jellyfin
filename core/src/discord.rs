@@ -199,8 +199,11 @@ fn activity_json(a: &Activity, show_title: bool, position: f64, now_ms: i64, cov
     };
     // A button to Bloom's page, shown to the people looking at the profile (Discord doesn't show it to
     // you yourself). Nothing about what is watched is in it.
+    // `status_display_type` 2 puts the details line (the title, or "Watching a show" when it's hidden)
+    // under the user's name in the member list, instead of the app name.
     let mut activity = json!({
         "type": 3,
+        "status_display_type": 2,
         "assets": assets,
         "buttons": [{ "label": "Get Bloom", "url": BUTTON_URL }],
     });
@@ -497,6 +500,7 @@ mod tests {
     fn playing_shows_the_title_episode_and_time_left() {
         let json = activity_json(&episode(false, 1.0), true, 600.0, 1_000_000, None);
         assert_eq!(json["type"], 3);
+        assert_eq!(json["status_display_type"], 2);
         assert_eq!(json["details"], "Tokyo Ghoul");
         assert_eq!(json["state"], "S1 E1, Tragedy");
         assert_eq!(json["timestamps"]["start"], 400_000);

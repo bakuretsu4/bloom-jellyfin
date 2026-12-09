@@ -3,6 +3,13 @@
 All notable changes to Bloom. The format follows [Keep a Changelog](https://keepachangelog.com),
 and versions follow [Semantic Versioning](https://semver.org).
 
+## [0.2.4] - 2026-12-08
+
+### Changed
+
+- **Discord's member list shows the title under your name** instead of just "Bloom". With **Show the
+  title** off it shows "Watching a show" (or film, or video), as before.
+
 ## [0.2.3] - 2026-10-30
 
 ### Fixed

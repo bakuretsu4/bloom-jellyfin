@@ -117,3 +117,6 @@ or a film. Trailers are never shown.
 
 The presence has a **Get Bloom** button linking to Bloom's GitHub page. Other people see it on your
 profile; Discord doesn't show it to you.
+
+In the member list the title (or "Watching a show" when it's hidden) shows under your name, instead of
+just "Bloom".
